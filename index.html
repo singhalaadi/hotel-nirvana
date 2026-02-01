@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Hotel Nirvana</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/hotel_favicon/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/hotel_favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="./assets/hotel_favicon/favicon-96x96.png">
+    <link rel="manifest" href="./assets/hotel_favicon/manifest.json">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="sticky-top z-3">
+        <nav class="navbar navbar-expand-lg navbar-glossy">
+            <div class="container-fluid px-3 px-md-4 px-lg-5 align-items-center position-relative">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="#" title="Go to home">
+                    <img src="./assets/hotel_logo.png" alt="NIRVANA Hotel Logo" height="40" width="40" />
+                    <span class="fw-semibold d-none d-md-inline" style="font-family: 'Buda';">NIRVANA</span>
+                </a>
+                <form class="d-flex d-lg-none flex-grow-1 mx-2" role="search" aria-label="Mobile site search">
+                    <input class="form-control form-control-sm" type="search" placeholder="Search rooms, dining, spa..." aria-label="Search" />
+                </form>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navMain">
+                    <form class="d-none d-lg-flex mx-lg-auto navbar-search me-lg-4 px-lg-5" role="search" aria-label="Site search">
+                        <input class="form-control flex-grow-1 me-2" type="search" placeholder="Search rooms, dining, spa..." aria-label="Search" />
+                        <button class="btn btn-gold px-3 py-2 text-nowrap" type="submit">Search</button>
+                    </form>
+                    <ul class="navbar-nav ms-lg-auto align-items-lg-center gap-lg-2 mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link nav-pill active" href="#home" aria-current="page">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link nav-pill has-caret" href="#rooms" id="roomsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" title="Browse room types">
+                                Rooms <span class="caret">▾</span>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="roomsDropdown">
+                                <li><a class="dropdown-item" href="#rooms">Suites</a></li>
+                                <li><a class="dropdown-item" href="#rooms">Deluxe Room</a></li>
+                                <li><a class="dropdown-item" href="#rooms">Family Room</a></li>
+                                <li> <hr class="dropdown-divider"> </li>
+                                <li><a class="dropdown-item" href="#rooms">All Accommodations</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link nav-pill has-caret" href="#offers" id="offersDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" title="View current offers"> 
+                                Offers <span class="caret">▾</span>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="offersDropdown">
+                                <li><a class="dropdown-item" href="#offers">Spa Discount</a></li>
+                                <li><a class="dropdown-item" href="#offers">Lounge Discount</a></li>
+                                <li><a class="dropdown-item" href="#offers">Dining Deals</a></li>
+                                <li> <hr class="dropdown-divider"> </li>
+                                <li><a class="dropdown-item" href="#offers">All Offers</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"> <a class="nav-link nav-pill" href="#gallery">Gallery</a> </li>
+                        <li class="nav-item"> <a class="nav-link nav-pill" href="#contact">Contact</a> </li>
+                        <li class="nav-item ms-lg-2">
+                            <a class="btn btn-gold px-3 py-2 text-nowrap" href="#booking" role="button">Book&nbsp;Now</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!--HERO SECTION (VIDEO)-->
+        <section class="hero-video">
+            <video class="hero-video-media" src="./assets/hotel_hero_section_video.mp4" autoplay muted loop poster="https://png.pngtree.com/background/20231030/original/pngtree-d-render-of-a-lavish-lobby-in-a-five-star-hotel-picture-image_5799098.jpg" aria-label="NIRVANA Hotel ambience video">
+                Your browser does not support the video tag.
+            </video>
+            <div class="hero-video-overlay" aria-hidden="true"></div>
+            <div class="hero-video-content container text-center">
+                <h1 class="display-5 fw-bold text-white mb-3">Welcome to <br><span>HOTEL NIRVANA</span></h1>
+                <p class="lead fw-semibold text-white mb-4"> Luxury rooms, fine dining, and tranquil spa experiences. </p>
+                <a href="#" class="btn btn-primary btn-lg px-4 text-nowrap fw-bold"> Book Now </a>
+            </div>
+        </section>
+
+        <!-- ROOMS / SUITES -->
+        <section id="rooms" class="py-5">
+            <div class="container text-center mb-5" style="font-family: 'Buda';">
+                <h2 class="fw-bold">Rooms &amp; Suites</h2>
+                <p class="text-muted fw-semibold">Experience luxury, elegance and comfort.</p>
+            </div>
+            <div class="container">
+                <div class="row g-4 row-cols-1 row-cols-md-3 align-items-stretch">
+                    <!-- Card 1: Luxury Suite -->
+                    <div class="col">
+                        <div class="card room-card h-100 shadow-sm">
+                            <img src="./assets/rooms_img/luxury_room.jpg" class="card-img-top room-card-img" alt="Luxury Suite with king bed and balcony" loading="lazy">
+                            <div class="card-body d-flex flex-column text-center">
+                                <h5 class="card-title mb-1">Luxury Suite</h5>
+                                <div class="room-rating text-warning mb-2" aria-label="4.5 out of 5 stars">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                    <span class="small text-body-secondary ms-1">(4.5)</span>
+                                </div>
+                                <div class="mb-3">
+                                    <span class="badge rounded-pill text-bg-light">King Bed</span>
+                                    <span class="badge rounded-pill text-bg-light">Balcony</span>
+                                    <span class="badge rounded-pill text-bg-light">Breakfast</span>
+                                </div>
+                                <p class="card-text text-muted room-desc mb-3"> Spacious suite with king bed &amp; balcony views. </p>
+                                <div class="small text-body-secondary mb-3">From ₹9,999 / night</div>
+                                <a href="#" class="btn btn-outline-primary mt-auto stretched-link">Go check out this room</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2: Deluxe Room -->
+                    <div class="col">
+                        <div class="card room-card h-100 shadow-sm">
+                            <img src="./assets/rooms_img/delux_room.jpg" class="card-img-top room-card-img" alt="Deluxe Room with modern design" loading="lazy">
+                            <div class="card-body d-flex flex-column text-center">
+                                <h5 class="card-title mb-1">Deluxe Room</h5>
+                                <div class="room-rating text-warning mb-2" aria-label="4.0 out of 5 stars">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star"></i>
+                                    <span class="small text-body-secondary ms-1">(4.0)</span>
+                                </div>
+                                <div class="mb-3">
+                                    <span class="badge rounded-pill text-bg-light">Queen Bed</span>
+                                    <span class="badge rounded-pill text-bg-light">City View</span>
+                                    <span class="badge rounded-pill text-bg-light">Wi-Fi</span>
+                                </div>
+                                <p class="card-text text-muted room-desc mb-3"> Modern design with premium amenities. </p>
+                                <div class="small text-body-secondary mb-3">From ₹6,499 / night</div>
+                                <a href="#" class="btn btn-outline-primary mt-auto stretched-link">Go check out this room</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3: Family Room -->
+                    <div class="col">
+                        <div class="card room-card h-100 shadow-sm">
+                            <img src="./assets/rooms_img/family_room_1.jpg" class="card-img-top room-card-img" alt="Family Room with two double beds" loading="lazy">
+                            <div class="card-body d-flex flex-column text-center">
+                                <h5 class="card-title mb-1">Family Room</h5>
+                                <div class="room-rating text-warning mb-2" aria-label="4.2 out of 5 stars">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                    <span class="small text-body-secondary ms-1">(4.2)</span>
+                                </div>
+                                <div class="mb-3">
+                                    <span class="badge rounded-pill text-bg-light">2x Double Beds</span>
+                                    <span class="badge rounded-pill text-bg-light">Sofa Bed</span>
+                                    <span class="badge rounded-pill text-bg-light">Mini-Fridge</span>
+                                </div>
+                                <p class="card-text text-muted room-desc mb-3"> Perfect for families with extra space. </p>
+                                <div class="small text-body-secondary mb-3">From ₹7,999 / night</div>
+                                <a href="#" class="btn btn-outline-primary mt-auto stretched-link">Go check out this room</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <a href="#rooms" class="btn btn-primary px-4">View All Rooms</a>
+                </div>
+            </div>
+        </section>
+
+        <!--OFFERS SECTION-->
+        <section id="offers" class="py-5 bg-light">
+            <div class="container text-center mb-5" style="font-family: Buda;">
+                <h2 class="fw-bold">Exclusive Offers</h2>
+                <p class="text-muted fw-semibold">Special savings & seasonal deals.</p>
+            </div>
+            <div class="container">
+                <div class="row g-4 row-cols-1 row-cols-md-3">
+                    <div class="col">
+                        <div class="p-4 rounded border text-center bg-white">
+                            <img src="./assets/offers_img/spa_offer_img.png" class="card-img-top room-card-img" alt="Family Room with two double beds" loading="lazy">
+                            <i class="bi bi-spa fs-1 text-primary"></i>
+                            <h5 class="mt-3">Spa Discount</h5>
+                            <p class="text-muted">20% off all treatments this month.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="p-4 rounded border text-center bg-white">
+                            <img src="./assets/offers_img/lounge_img.jpg" class="card-img-top room-card-img" alt="Family Room with two double beds" loading="lazy">
+                            <i class="bi bi-cup-hot fs-1 text-primary"></i>
+                            <h5 class="mt-3">Lounge Offer</h5>
+                            <p class="text-muted">Buy 1 Get 1 Free on beverages.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="p-4 rounded border text-center bg-white">
+                            <img src="./assets/offers_img/dining_offers.jpg" class="card-img-top room-card-img" alt="Family Room with two double beds" loading="lazy">
+                            <i class="bi bi-egg-fried fs-1 text-primary"></i>
+                            <h5 class="mt-3">Dining Deals</h5>
+                            <p class="text-muted">Flat ₹500 off on dinner buffet.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <a href="#offers" class="btn btn-primary px-4">View All Offers</a>
+                </div>
+            </div>
+        </section>
+
+        <!--GALLERY SECTION-->
+        <section id="gallery" class="py-5">
+            <div class="container text-center mb-4" style="font-family: 'Buda';">
+                <h2 class="fw-bold">Gallery</h2>
+                <p class="text-muted fw-semibold">A glimpse of NIRVANA — rooms, dining &amp; spaces</p>
+            </div>
+            <div class="container d-flex justify-content-center">
+                <div id="galleryCarousel" class="carousel slide w-100" data-bs-ride="carousel" data-bs-interval="3500" data-bs-pause="false" data-bs-touch="true">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                    <!-- Slides -->
+                    <div class="carousel-inner">
+                        <!-- Slide 1: Luxury Suite-->
+                        <div class="carousel-item active">
+                            <img src="./assets/gallery_img/luxury_suite.jpg" class="d-block w-100" alt="Luxury Suite at Nirvana Hotel">
+                            <div class="carousel-caption text-center">
+                                <h5 class="fw-semibold">Luxury Suite</h5>
+                                <p class="mb-3">Spacious suite with balcony views &amp; curated amenities.</p>
+                                <a href="#rooms" class="btn btn-primary btn-sm">Explore Rooms</a>
+                            </div>
+                        </div>
+                        <!-- Slide 2: Spa & Wellness  -->
+                        <div class="carousel-item">
+                            <img src="./assets/gallery_img/spa_and_wellness.jpg" class="d-block w-100" alt="Spa and Wellness at Nirvana Hotel">
+                            <div class="carousel-caption text-center">
+                                <h5 class="fw-semibold">Spa &amp; Wellness</h5>
+                                <p class="mb-3">Relax, refresh, and rejuvenate.</p>
+                                <a href="#offers" class="btn btn-primary btn-sm">Spa Deals</a>
+                            </div>
+                        </div>
+                        <!-- Slide 3: Dining & Lounge -->
+                        <div class="carousel-item">
+                            <img src="./assets/gallery_img/dining_and_lounge.jpg" class="d-block w-100" alt="Dining and Lounge at Nirvana Hotel">
+                            <div class="carousel-caption text-center">
+                                <h5 class="fw-semibold">Dining &amp; Lounge</h5>
+                                <p class="mb-3">Signature cuisine &amp; handcrafted beverages.</p>
+                                <a href="#offers" class="btn btn-primary btn-sm">View Offers</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Controls -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#galleryCarousel" data-bs-slide="prev" aria-label="Previous">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#galleryCarousel" data-bs-slide="next" aria-label="Next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-body-tertiary pt-5 mt-5">
+        <div class="container">
+            <div class="row g-4 row-cols-1 row-cols-sm-2 row-cols-lg-4">
+                <div class="col">
+                    <div class="d-flex align-items-center gap-2 mb-2">
+                        <img src="./assets/hotel_logo.png" alt="NIRVANA Logo" width="36" height="36" class="rounded"/>
+                        <span class="fs-5 fw-semibold" style="font-family: 'Buda';">NIRVANA</span>
+                    </div>
+                    <p class="text-body-secondary mb-3"> Premium hospitality in the heart of the city—rooms, dining, spa & curated experiences. </p>
+                    <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+                        <li class="ms-3"><a class="text-muted" href="#"><svg class="bi" width="24" height="24"><use xlink:href="#twitter"></use></svg></a></li>
+                        <li class="ms-3"><a class="text-muted" href="#"><svg class="bi" width="24" height="24"><use xlink:href="#instagram"></use></svg></a></li>
+                        <li class="ms-3"><a class="text-muted" href="#"><svg class="bi" width="24" height="24"><use xlink:href="#facebook"></use></svg></a></li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <h6 class="text-uppercase text-body-secondary fw-semibold mb-3">Explore</h6>
+                    <ul class="nav flex-column small">
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body">Home</a></li>
+                        <li class="nav-item mb-2"><a href="#rooms" class="nav-link p-0 text-body">Rooms</a></li>
+                        <li class="nav-item mb-2"><a href="#offers" class="nav-link p-0 text-body">Offers</a></li>
+                        <li class="nav-item mb-2"><a href="#gallery" class="nav-link p-0 text-body">Gallery</a></li>
+                        <li class="nav-item mb-2"><a href="#footer" class="nav-link p-0 text-body">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <h6 class="text-uppercase text-body-secondary fw-semibold mb-3">Experiences</h6>
+                    <ul class="nav flex-column small">
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body">Suites</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body">Spa & Wellness</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body">Dining</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body">Lounge</a></li>
+                    </ul>
+                </div>
+                <div class="col" id="contact">
+                    <h6 class="text-uppercase text-body-secondary fw-semibold mb-3">Contact</h6>
+                    <ul class="list-unstyled small text-body mb-3">
+                        <li class="mb-1"><i class="bi bi-geo-alt me-2"></i> 123 Serenity Ave, City, Country</li>
+                        <li class="mb-1"><i class="bi bi-telephone me-2"></i> +00 12345 54321</li>
+                        <li class="mb-1"><i class="bi bi-envelope me-2"></i> hello@nirvana.hotel</li>
+                    </ul>
+                    <form class="mt-3">
+                        <label for="nl" class="form-label small mb-2">Get exclusive offers</label>
+                        <div class="input-group">
+                            <input id="nl" type="email" class="form-control form-control-sm" placeholder="Email address" />
+                            <button class="btn btn-primary btn-sm" type="button">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="border-top mt-4 pt-3 pb-4 d-flex flex-column flex-sm-row justify-content-between align-items-start align-items-sm-center gap-2">
+                <p class="small text-body-secondary mb-0">© 2025 NIRVANA Hotel. All rights reserved.</p> 
+                <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+                    <li class="ms-3"><a class="text-muted" href="#" aria-label="Twitter"><i class="bi bi-twitter-x fs-4"></i></a></li>
+                    <li class="ms-3"><a class="text-muted" href="#" aria-label="Instagram"><i class="bi bi-instagram fs-4"></i></a></li>
+                    <li class="ms-3"><a class="text-muted" href="#" aria-label="Facebook"><i class="bi bi-facebook fs-4"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js" integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+" crossorigin="anonymous"></script>
+</body>
+
+</html>
